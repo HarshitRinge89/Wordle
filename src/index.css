@@ -5,6 +5,7 @@ main{
   display: flex;
   flex-direction: column;
   align-items: center;
+  height:100%;
 }
 body{
   font-family: sans-serif;
@@ -33,7 +34,7 @@ header>p{
   align-items: center;
   justify-content: center;
   border-radius: 5px;
-  margin-block: 30px;
+  margin-block: 15px;
   width: 100%;
   max-width: 350px;
 }
@@ -92,8 +93,8 @@ section.word{
 }
 section.word >span{
   color: aliceblue;
-  height: 40px;
-  width: 40px;
+  height: 60px;
+  width: 60px;
   background-color: hsl(0,0%,15%);
   display: flex;
   justify-content: center;
@@ -113,11 +114,12 @@ section.keyboard{
 }
 section.keyboard > button{
     background-color: #FCBA29;
-    height: 35px;
-    width: 35px;
+    height: 46px;
+    width: 46px;
     border: 1px solid #D7D7D7;
     border-radius: 3px;
     cursor: pointer;
+    font-size: medium;
 }
 section.keyboard > button.correct{
   background-color: #10A958;
@@ -138,7 +140,8 @@ section.keyboard > button.wrong{
   border: 1px solid #D7D7D7;
   border-radius: 4px;
   width: 225px;
-  height: 40px;
+  height: 50px;
+  font-size: medium;
   background-color: rgb(0, 132, 255);
   color: hsl(0,0%,100%);
 }
